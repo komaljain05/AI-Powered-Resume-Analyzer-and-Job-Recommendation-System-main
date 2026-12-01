@@ -1,0 +1,29 @@
+# Additional database files
+*.sqlite
+*.sqlite3
+instance/
+
+# Uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# Python environments
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Secrets
+.env.*
+!.env.example
+sample_resumes/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache files
+__pycache__/
+*.py[cod]

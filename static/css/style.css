@@ -1,0 +1,223 @@
+/* ==============================================================================
+   AI-Powered Resume Analyzer & Career Recommender
+   Custom Styling & Theme (Inter & Outfit typography, modern cards, gradients)
+   ============================================================================== */
+
+:root {
+    --bs-font-sans-serif: 'Inter', system-ui, -apple-system, sans-serif;
+    --bs-primary: #3b82f6;
+    --bs-primary-rgb: 59, 130, 246;
+    --bs-dark: #0f172a;
+    --card-border-radius: 1rem;
+}
+
+body {
+    font-family: var(--bs-font-sans-serif);
+    color: #1e293b;
+    background-color: #f8fafc !important;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: 'Outfit', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-radial: radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.15), transparent 40%);
+    pointer-events: none;
+}
+
+.text-gradient {
+    background: linear-gradient(135deg, #60a5fa 0%, #c084fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.max-w-500 { max-width: 500px; }
+.max-w-600 { max-width: 600px; }
+.max-w-200 { max-width: 200px; }
+
+/* Cards & Hover Effects */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.step-card:hover, .job-card:hover, .recommendation-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.1) !important;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Upload Dropzone */
+.upload-dropzone {
+    border: 2px dashed #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.upload-dropzone:hover {
+    border-color: #3b82f6;
+    background-color: #eff6ff !important;
+}
+
+.file-input-hidden {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Custom Badges */
+.bg-purple {
+    background-color: #8b5cf6 !important;
+    color: #ffffff !important;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (min-width: 992px) {
+    .border-end-lg {
+        border-right: 1px solid #e2e8f0;
+    }
+}
+
+
+/* =============================================================================
+   CareerMatch AI — refreshed visual system
+   Presentation-only overrides. Flask routes, forms and Jinja data stay intact.
+   ============================================================================= */
+:root {
+    --cm-ink: #17243b;
+    --cm-muted: #64748b;
+    --cm-blue: #2563eb;
+    --cm-blue-dark: #1746a2;
+    --cm-border: #e5eaf2;
+    --cm-surface: #ffffff;
+    --cm-bg: #f5f7fb;
+    --cm-radius: 18px;
+}
+
+html { scroll-behavior: smooth; }
+body {
+    color: var(--cm-ink);
+    background: var(--cm-bg) !important;
+    line-height: 1.65;
+}
+.navbar.careermatch-navbar {
+    background: rgba(255,255,255,.96) !important;
+    border-bottom: 1px solid var(--cm-border);
+    backdrop-filter: blur(14px);
+}
+.careermatch-navbar .navbar-brand { color: var(--cm-ink) !important; font-size: 1.16rem; }
+.careermatch-navbar .brand-icon { width: 42px; height: 42px; padding: 0 !important; border-radius: 13px !important; }
+.careermatch-navbar .nav-link { color: #52627a !important; font-weight: 600; padding: .55rem .8rem !important; border-radius: 10px; }
+.careermatch-navbar .nav-link:hover { color: var(--cm-blue) !important; background: #eff5ff; }
+.careermatch-navbar .btn { border-radius: 10px; font-weight: 650; padding: .55rem .9rem; }
+
+.btn { border-radius: 11px; font-weight: 650; transition: transform .18s ease, box-shadow .18s ease, background .18s ease; }
+.btn-primary { background: var(--cm-blue); border-color: var(--cm-blue); box-shadow: 0 5px 14px rgba(37,99,235,.16); }
+.btn-primary:hover { background: var(--cm-blue-dark); border-color: var(--cm-blue-dark); transform: translateY(-1px); }
+.btn-outline-primary { border-color: #bfd2fa; color: var(--cm-blue); }
+.btn-outline-primary:hover { background: #eff5ff; border-color: var(--cm-blue); color: var(--cm-blue-dark); }
+
+.hero-section {
+    background: radial-gradient(ellipse at 78% 20%, rgba(68,132,255,.25), transparent 36%), linear-gradient(125deg, #10264c 0%, #163d79 54%, #1d56a8 100%);
+    overflow: hidden;
+}
+.hero-section::before { background: radial-gradient(circle at 12% 85%, rgba(255,255,255,.09), transparent 28%); }
+.hero-section .container { position: relative; z-index: 1; }
+.hero-section h1 { max-width: 760px; font-size: clamp(2.5rem, 5vw, 4.25rem); font-weight: 800; letter-spacing: -.045em; }
+.hero-section .lead { color: rgba(255,255,255,.82) !important; max-width: 690px; font-size: 1.08rem; }
+.hero-section .text-gradient { background: linear-gradient(100deg, #9fc5ff, #ffffff); -webkit-background-clip: text; background-clip: text; }
+.hero-section .card { border: 1px solid rgba(255,255,255,.17) !important; background: rgba(10,25,53,.68) !important; box-shadow: 0 24px 70px rgba(4,15,35,.3) !important; backdrop-filter: blur(12px); }
+.hero-section .btn-outline-light { border-color: rgba(255,255,255,.55); color: white; }
+.hero-section .btn-outline-light:hover { background: white; color: var(--cm-blue-dark); }
+.hero-section .badge { letter-spacing: .02em; }
+
+main > .container, main .container { max-width: 1180px; }
+.card {
+    border: 1px solid var(--cm-border) !important;
+    border-radius: var(--cm-radius) !important;
+    box-shadow: 0 7px 24px rgba(24,46,82,.045) !important;
+}
+.card:hover { border-color: #d8e3f5 !important; }
+.step-card, .job-card, .recommendation-card, .stat-card { background: var(--cm-surface); }
+.step-card:hover, .job-card:hover, .recommendation-card:hover { box-shadow: 0 16px 32px rgba(24,46,82,.10) !important; }
+.stat-icon, .step-icon { border-radius: 14px; }
+.bg-light { background-color: #f5f7fb !important; }
+.text-muted { color: var(--cm-muted) !important; }
+.form-control, .form-select { border: 1px solid #dbe3ef; border-radius: 10px; padding: .72rem .9rem; }
+.form-control:focus, .form-select:focus { border-color: #8bb4ff; box-shadow: 0 0 0 .22rem rgba(37,99,235,.12); }
+.table { --bs-table-bg: transparent; }
+.table thead th { color: #64748b; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; border-bottom-color: var(--cm-border); }
+.badge { border-radius: 8px; font-weight: 650; padding: .45em .65em; }
+.progress { background: #e9eff8; border-radius: 999px; overflow: hidden; }
+.progress-bar { border-radius: 999px; }
+.upload-dropzone { border: 2px dashed #b9c9df; border-radius: 18px; background: #f8fbff; }
+.upload-dropzone:hover { border-color: var(--cm-blue); background: #eff6ff !important; }
+.breadcrumb { font-size: .9rem; }
+.alert { border: 0; border-radius: 12px; }
+.careermatch-footer { background: #fff; border-top: 1px solid var(--cm-border); color: var(--cm-muted); }
+.careermatch-footer .badge { font-weight: 600; }
+
+/* Better spacing and readability across existing dashboard and detail screens. */
+main .container.py-4 { padding-top: 2rem !important; padding-bottom: 2.5rem !important; }
+main h2, main h3, main h4, main h5 { color: var(--cm-ink); }
+main .border-bottom, main .border-top { border-color: var(--cm-border) !important; }
+main .shadow-sm { box-shadow: 0 7px 24px rgba(24,46,82,.045) !important; }
+main .shadow-lg { box-shadow: 0 18px 45px rgba(24,46,82,.12) !important; }
+
+@media (max-width: 767.98px) {
+    .hero-section .container { padding-top: 2.2rem !important; padding-bottom: 2.2rem !important; }
+    .hero-section h1 { font-size: 2.55rem; }
+    .hero-section .lead { font-size: 1rem; }
+    .careermatch-navbar .navbar-collapse { padding-top: .9rem; }
+    .careermatch-navbar .navbar-nav { gap: .15rem !important; }
+    .careermatch-navbar .d-flex.align-items-center.gap-2 { align-items: stretch !important; flex-wrap: wrap; padding-top: .7rem; }
+    .careermatch-navbar .d-flex.align-items-center.gap-2 > a { flex: 1 1 auto; text-align: center; }
+    main .container.py-4 { padding-top: 1.25rem !important; }
+}
